@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+    header, main, footer{
+        padding: 0px;
+        margin: 0px;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column; /* stack children vertically */
+    align-items: left;    /* center horizontally */
+    justify-content: flex-start; /* start from top */
+    gap: 0px;              /* space between stacked elements */
+    min-height: 200vh;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.clock{ 
+    display: flex;
+    align-items: center;
+    font-size: 200px;
+    gap: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    display: inline-block; /* Needed for transform to work properly */
+    transform: scaleY(2.5); /* 1.5 = 150% taller */
+    transform-origin: top right; /* Optional: where the stretch starts */
+  border: 2px solid rgba(62,50,105,0.95); /* box border */
+  border-radius: 0px;                 /* rounded corners */
+  padding: 0px 0px;
+  background: rgb(58, 52, 100); /* background color */
+  max-width: 1290px; /* minimum width */
+  max-height: 500px; /* minimum height */
+  transform-origin: top right;
+    color: rgb(255, 255, 255)
+}
+.clock .pt{
+    margin: 0 6px;
+}
+html, body { height: 100%; overflow: hidden; }  
